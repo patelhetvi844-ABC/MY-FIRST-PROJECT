@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f6f8;
+      color: #333;
+      text-align: center;
+    }
+    header {
+      background-color: #24292e;
+      color: white;
+      padding: 40px 20px;
+    }
+    main {
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+    button {
+      background-color: #2ea44f;
+      color: white;
+      border: LIGHT PURPLE;
+      padding: 12px 24px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #22863a;
+    }
+    footer {
+      margin-top: 40px;
+      color: #666;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to My Website</h1>
+    <p>Built and hosted with GitHub</p>
+  </header>
+
+  <main>
+    <h2>About Me</h2>
+    <p>Hello! This is my very first website. I can edit this text anytime to make it my own.</p>
+    <button onclick="alert('Thanks for clicking!')">Click Me</button>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 My First Website</p>
+  </footer>
+
+</body>
+</html>
